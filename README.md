@@ -15,22 +15,7 @@ Built for the CodingBN Phase 1 Final Project (Track D). The workflow combines AI
 - Lets a reviewer approve it for advisory release or reject it.
 - Displays a formatted report only after approval and handles invalid input, processing failures and repeated review attempts.
 
-```mermaid
-flowchart TD
-    A[Submit business idea] --> B{Valid proposal?}
-    B -- No --> C[Invalid proposal]
-    B -- Yes --> D[AI assessment]
-    D --> E[Save pending report]
-    D -. Processing failure .-> X[Processing failed]
-    E --> F[Submission confirmation and report ID]
-    F -. Separate reviewer form .-> G{Eligible pending report?}
-    G -- No --> H[Review unavailable]
-    G -- Yes --> I{Human decision}
-    I -- Approve --> J[Verify approval]
-    J --> K[Display advisory report]
-    I -- Reject --> L[Verify rejection]
-    L --> M[Rejection confirmation]
-```
+![Boardroom AI Lite workflow](Boardroom_AI_Lite_Flowchart.png)
 
 The diagram is simplified. See the annotated workflow for the full error routes.
 
@@ -44,11 +29,13 @@ Lite does not contain multiple AI agents.
 
 | File | Purpose |
 |---|---|
-| [Workflow JSON](workflows/boardroom-ai-lite-v1.0-annotated-labeled.json) | Importable n8n workflow: 21 functional nodes and eight explanatory sticky notes |
-| [Project report](docs/Boardroom_AI_Lite_Submission_Report_Styled.pdf) | Design decisions, implementation, challenges, lessons and limitations |
-| [Flowchart](docs/Boardroom_AI_Lite_Flowchart.pdf) | Overview of the workflow |
-| [Test report](testing/Boardroom_AI_Lite_Test_Report.xlsx) | Nine documented test cases |
-| [Test evidence](testing/Boardroom_AI_Lite_Test_Evidence_Updated.pdf) | Representative screenshots |
+| [Workflow JSON](boardroom-ai-lite-v1.0-annotated-labeled.json) | Importable n8n workflow: 21 functional nodes and eight explanatory sticky notes |
+| [Project report](PROJECT_REPORT.md) | Design decisions, implementation, challenges, lessons and limitations |
+| [Flowchart](Boardroom_AI_Lite_Flowchart.png) | Overview of the workflow |
+| [Test report](Boardroom_AI_Lite_Test_Report.xlsx) | Nine documented test cases |
+| [Test evidence](TEST_EVIDENCE.md) | Representative screenshots |
+
+The report, flowchart and evidence above open directly in GitHub without needing a PDF viewer.
 
 ## How to run it
 
